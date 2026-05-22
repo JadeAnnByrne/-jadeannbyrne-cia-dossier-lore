@@ -363,7 +363,7 @@ DIRECTORATE OF ANALYSIS
 22 MAY 2026
 
 MEMORANDUM FOR: Senior Intelligence Directorate
-SUBJECT: Personnel Vulnerability and Strategic Utility Assessment: BYRNE, Jade Ann (Alias: PICKETT, David Peter)
+SUBJECT: Personnel Vulnerability and Strategic Utility Assessment: BYRNE, Jade Ann
 CLASSIFICATION: SECRET // ORCON // NOFORN
 
 ```
